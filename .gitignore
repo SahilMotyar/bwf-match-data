@@ -1,0 +1,5 @@
+/badminton.jpg
+
+# Raw per-tournament API cache — kept local only, never published
+matches/
+*.json.gz
